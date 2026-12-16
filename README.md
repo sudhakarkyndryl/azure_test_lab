@@ -1,2 +1,2 @@
-# azure_Practice_repo
+# sudhai_Practice_repo
 Lab practice for Azure devopps
